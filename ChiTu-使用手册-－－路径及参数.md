@@ -1,9 +1,9 @@
 ## 页面的加载
 在浏览器输入 url，例如：http://localhost:8080/chitu/scaffold/#home/index?text=欢迎使用 ChiTu
 
-ChiTu 会将 url 中的 hash 即：#home/index?text=欢迎使用 ChiTu，默认情况下，会转换成路径 modules/home/index 然后加载相应的 html 和 js 文件。即：modules/home/index.html 和 modules/home/index.js 文件。
+ChiTu 会将 url 中的 hash 即：#home/index?text=欢迎使用 ChiTu，会转换成路径 modules/home/index 然后加载相应的 html 和 js 文件。即：modules/home/index.html 和 modules/home/index.js 文件。
 
-所以，在默认情况下，所有的页面都应该放在 moudles 目录。
+所有的页面都应该放在 moudles 目录。
  
 （注：以上提及的，都是在默认情况，事实上，这些都是可以配置或重写的，后面会提到）
 
