@@ -14,6 +14,8 @@ git clone https://github.com/ansiboy/chitu-mobile-scaffold
 * 完成后，在项目的目录，将会看到名为 chitu-mobile-scaffold 的文件夹。
 ![](http://images2015.cnblogs.com/blog/24769/201606/24769-20160622151624281-876633830.png)
 
+* 执行 npm install 命令。（当然，你得先安装 nodejs ）
+
 * 执行命 grunt
 ![](http://images2015.cnblogs.com/blog/24769/201606/24769-20160622155811516-804342559.png)
 
