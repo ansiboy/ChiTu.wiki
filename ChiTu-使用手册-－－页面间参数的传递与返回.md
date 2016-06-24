@@ -6,6 +6,7 @@ ChiTu 的 Application 提供了一个 redirect 方法，这个方法可以把一
 ## 页面间参数的返回
 我们一般可以通过事件来把值返回到上一个页面。
 
+
 现在把 product/list 页面改一下。
 
 ```html
