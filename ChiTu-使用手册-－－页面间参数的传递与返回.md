@@ -78,3 +78,10 @@ class ProductItemPage extends chitu.Page {
 export = ProductItemPage;
 ```
 
+运行 product/list 页面，如下图
+
+![](http://images.cnblogs.com/cnblogs_com/ansiboy/172000/o_QQ20160624-3.png)
+
+点击按钮
+
+![](http://images.cnblogs.com/cnblogs_com/ansiboy/172000/o_QQ20160624-4.png)
