@@ -15,6 +15,9 @@ interface RouteData {
 ```
 ChiTu框架在加数据时，先对 URL 对进行解释成 RouteData，然后根据 RouteData 的结果来进行加载。其中：actionPath 是指 JS 文件，viewPath 是 html 文件, resource 是其它资源文件，例如 css 样式文件。pageName 指的是页面的名称。
 
+默认情况下：
+
+
 
 
 
